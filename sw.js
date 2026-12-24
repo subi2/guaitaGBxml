@@ -1,5 +1,5 @@
 /* SPDX-License-Identifier: AGPL-3.0-only — guaitaGBXML: cache offline (precàrrega + cache-first) */
-const CACHE = 'guaitaGBXML-v0.14-l1';
+const CACHE = 'guaitaGBXML-v0.14-l2';
 const ASSETS = [
   './', 'index.html', 'app/guaitaGBXML.html', 'manifest.webmanifest',
   'pageCAT/index.html', 'pageCAT/ajuda.html', 'pagesENG/index.html', 'pagesENG/help.html',
