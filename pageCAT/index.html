@@ -52,5 +52,30 @@ footer p{margin:4px 0}
 <div class="page"><section><h2>Què fa</h2><div class="st">Veure el model i revisar-ne les dades</div><div class="grid"><div class="card"><h3>Geometria 3D sense edició</h3><p>La geometria es llegeix tal com és: espais, superfícies, obertures i ombres de sol. Mai no es modifica.</p></div><div class="card"><h3>Dades editables</h3><p>Noms, tipus i construccions es poden corregir, amb desfer i refer.</p></div><div class="card"><h3>Anàlisi de l'envolupant</h3><p>Àrees, U des de les capes, WWR, compacitat i límits del CTE DB-HE1 per zona climàtica.</p></div><div class="card"><h3>Validació</h3><p>Més de vint codis d'avís per detectar dades incompletes o incoherents abans de simular.</p></div><div class="card"><h3>Comparació de models</h3><p>Diferències entre dues versions d'un mateix projecte, element a element.</p></div><div class="card"><h3>Fitxers grans</h3><p>Els models de desenes de milers de superfícies es processen en segon pla sense bloquejar la interfície.</p></div></div></section>
 <section><h2>Com començar</h2><div class="st">Tres passos</div><ol class="steps"><li>Obre l'app i arrossega un fitxer .xml o .gbxml a la finestra, o fes servir el botó d'obrir.</li><li>Explora el model amb les vistes, el cub de vista i les seccions.</li><li>Revisa l'envolupant i la validació, corregeix les dades que calgui i exporta els resultats.</li></ol><p><a class="btn pri" href="../app/guaitaGBXML.html">Obre l'app</a> <a class="btn" href="ajuda.html">Llegeix el manual</a></p></section>
 <section id="legal"><h2>Legal</h2><div class="st">Llicència, dades i avís</div><ul class="legal"><li><b>Programari lliure (AGPL-3.0-only).</b> guaitaGBXML és programari lliure sota la <a href="https://github.com/subi2/guaitaGBxml/blob/main/LICENSE">GNU Affero General Public License v3.0</a>. © 2026 Jordi Subirós · SBS BiM Consulting. Si en distribueixes o en publiques en xarxa una versió modificada, has d'oferir el codi font als usuaris amb la mateixa llicència.</li><li><b>Dades privades.</b> El fitxer gbXML es processa al teu navegador. No hi ha servidor, comptes, cookies de seguiment ni analítica; no s'envia cap dada a tercers.</li><li><b>Llibreries de tercers.</b> Inclou Three.js (llicència MIT) i les fonts IBM Plex (SIL Open Font License 1.1).</li><li><b>Independència.</b> guaitaGBXML és independent: no està afiliada, avalada ni patrocinada per cap fabricant de programari BIM ni per cap administració. Aquest text no és assessorament jurídic.</li><li><b>Sense garantia.</b> Guaita Apps es distribueix «tal com és», sense cap garantia. La verificació dels resultats i la responsabilitat derivada del seu ús recauen únicament sobre l'usuari final.</li></ul></section></div>
-<footer><div class="fin"><div class="fb"><span class="cells"><span></span><span></span><span></span><span></span></span> Guaita<em>GBXML</em></div><p><b>SBS BIM Consulting 2026</b> · © Jordi Subirós · AGPL-3.0-only · <a href="https://github.com/subi2/guaitaGBxml" target="_blank" rel="noopener noreferrer">GitHub</a> · <a href="https://github.com/subi2/guaitaGBxml/blob/main/LICENSE">LICENSE</a></p><p>Guaita Apps es distribueix «tal com és», sense cap garantia. Les eines estan pensades desde la recerca i com a suport tècnic i educatiu; la verificació dels resultats i la responsabilitat derivada del seu ús recauen únicament sobre l'usuari final.</p></div></footer>
+<footer><div class="fin"><div class="fb"><span class="cells"><span></span><span></span><span></span><span></span></span> Guaita<em>GBXML</em></div><p><b>SBS BIM Consulting 2026</b> · © Jordi Subirós · AGPL-3.0-only · <a href="https://github.com/subi2/guaitaGBxml" target="_blank" rel="noopener noreferrer">GitHub</a> · <a href="https://github.com/subi2/guaitaGBxml/blob/main/LICENSE">LICENSE</a></p><p>Guaita Apps es distribueix «tal com és», sense cap garantia. Les eines estan pensades desde la recerca i com a suport tècnic i educatiu; la verificació dels resultats i la responsabilitat derivada del seu ús recauen únicament sobre l'usuari final.</p></div><p class="gc-nota" style="font-size:.8rem;line-height:1.5;opacity:.8;max-width:78ch;margin:1.2rem 0 0">Aquesta pàgina compta visites i clics amb <a href="https://www.goatcounter.com" target="_blank" rel="noopener noreferrer" style="color:inherit">GoatCounter</a>, sense galetes i sense desar la teva IP (<a href="https://guaitaapps.goatcounter.com/" target="_blank" rel="noopener noreferrer" style="color:inherit">estadístiques públiques</a>). L'app no porta cap comptador.</p>
+</footer>
+<script>
+/* Estadístiques de visites (GoatCounter): només a la pàgina publicada, mai en una còpia local ni dins l'app. */
+(function(){
+  if(location.hostname!=="subi2.github.io")return;
+  var EINA="guaitaGBxml",g=document.createElement("script");
+  g.async=true;g.src="https://gc.zgo.at/count.js";g.setAttribute("data-goatcounter","https://guaitaapps.goatcounter.com/count");document.head.appendChild(g);
+  document.addEventListener("click",function(e){
+    var a=e.target.closest&&e.target.closest("a[href]"),u,p,t,l,n;
+    if(!a||!window.goatcounter||!window.goatcounter.count)return;
+    u=a.href;p=decodeURIComponent(a.pathname||"");
+    if(/github\.com\/subi2/i.test(u))t=/SPONSORS/i.test(u)?"patrocini":"codi";
+    else if(a.hostname!==location.hostname||a.pathname===location.pathname)return;
+    else if(/SPONSORS/i.test(p))t="patrocini";
+    else if(/(HLP|ajuda|help)[^/]*\.html$/i.test(p))t="ajuda";
+    else if(a.hasAttribute("download"))t="descarrega";
+    else if(/(pageCAT|pagesENG)\/index\.html$/.test(p)&&/^(guaitaFitxers|guaitaGBxml|guaitaCO2)$/.test(EINA))return;
+    else if(/\.html$/i.test(p))t="obre";
+    else return;
+    l=/pageseng|-ENG|_EN\b|help\.html$/i.test(p)||(/\/app\//.test(p)&&/^en/i.test(document.documentElement.lang))?"en":"ca";
+    n=t+"/"+EINA+(t==="codi"||t==="patrocini"?"":"-"+l);
+    window.goatcounter.count({path:n,title:n,event:true});
+  },true);
+})();
+</script>
 </body></html>
